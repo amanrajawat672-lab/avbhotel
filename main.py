@@ -19,7 +19,7 @@ COLUMNS = [
     "neighbourhood_group", "neighbourhood",
 ]
 
-model =joblib.load("Model_pipeline.pkl")
+model =joblib.load("Model_Pipeline.pkl")
 
 # Pydantic Model = the input validation
 class Features(BaseModel):
